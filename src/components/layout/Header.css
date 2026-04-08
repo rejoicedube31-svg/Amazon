@@ -1,0 +1,91 @@
+.header {
+  height: 60px;
+  background-color: #131921;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.login-logo {
+  width: 110px;
+  object-fit: contain;
+  margin-right: 20px;
+  cursor: pointer;
+  background: white;
+}
+
+.header_search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  border-radius: 4px;
+  background-color: white;
+  height: 38px;
+  overflow: hidden;
+}
+
+.header_Input {
+  flex: 1;
+  border: none;
+  padding: 0 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+.header_searchIcon {
+  background-color: #febd69;
+  color: black;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header_nav {
+  display: flex;
+  justify-content: space-evenly;
+  margin-left: 20px;
+  min-width: 280px;
+}
+
+.header_option {
+  display: flex;
+  flex-direction: column;
+  margin-left: 10px;
+  margin-right: 10px;
+  cursor: pointer;
+  color: white;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.header_optionOne {
+  font-size: 12px;
+}
+
+.header_optionTwo {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.header_optionBasket {
+  display: flex;
+  align-items: center;
+  color: white;
+  cursor: pointer;
+  margin-left: 10px;
+  font-size: 14px;
+}
+
+.header_basketCount {
+  margin-left: 6px;
+  font-weight: 700;
+  color: #f08804;
+}

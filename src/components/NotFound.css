@@ -1,0 +1,19 @@
+.not_found {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    flex-direction: column;
+}
+
+.img_top {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+}
+
+.img_bottom {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+}
